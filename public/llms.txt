@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+A business specializing in outdoor advertising signage and construction site fencing solutions. The company serves the construction and real estate industry, pr
+
+### שירותים
+https://example.com/services
+שירותים | פיקס דיזיין. גידור לאתרי בניה
+
+### אודות
+https://example.com/about
+אודות | פיקס דיזיין. גידור לאתרי בניה
+
+### צור קשר
+https://example.com/contact
+צור קשר | פיקס דיזיין. גידור לאתרי בניה
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
